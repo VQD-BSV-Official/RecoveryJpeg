@@ -5,11 +5,7 @@
 
 - ✍️ ~99% hand-written; the remaining ~1% used AI only to simplify the code
 - ⏱️ Many mistakes and countless hours went into getting it right
-<<<<<<< HEAD
 - 🎯 I stopped at this version (v1.9.2), due to lack of funding and time constraints.
-=======
-- 🎯 I stopped at this version, due to lack of funding and time constraints.
->>>>>>> 48ef70ed974a2488a9be5b42c4d027700b9678d6
 
 ***If this project helps you, consider donating:***
 
