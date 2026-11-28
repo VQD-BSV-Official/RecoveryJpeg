@@ -5,7 +5,11 @@
 
 - ✍️ ~99% hand-written; the remaining ~1% used AI only to simplify the code
 - ⏱️ Many mistakes and countless hours went into getting it right
+<<<<<<< HEAD
 - 🎯 I stopped at this version (v1.9.2), due to lack of funding and time constraints.
+=======
+- 🎯 I stopped at this version, due to lack of funding and time constraints.
+>>>>>>> 48ef70ed974a2488a9be5b42c4d027700b9678d6
 
 ***If this project helps you, consider donating:***
 
@@ -103,6 +107,7 @@ python "main.pyw"
 > [!NOTE]
 > Email me for paid file-recovery requests (fees apply). Questions and issues will be answered as soon as possible.
 
-<a href="https://youtu.be/Y71KwogXW8s">
-  <img src="https://img.youtube.com/vi/Y71KwogXW8s/maxresdefault.jpg" width="600">
-</a>
+[![How to Fix Gray Corrupted Photos](https://ytcards.demolab.com/?id=Y71KwogXW8s&title=How+to+Fix+Gray+Corrupted+Photos+%7C+Step-by-Step+RecoveryJpeg&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "
+How to Fix Gray Corrupted Photos | Step-by-Step RecoveryJpeg")](https://youtu.be/Y71KwogXW8s)
+[![Repairing JPEG file encoded by ransomware 100% Free](https://ytcards.demolab.com/?id=oKuoWYz6NP8&title=Repairing+JPEG+file+encoded+by+ransomware+100%25+Free&lang=en&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "
+Repairing JPEG file encoded by ransomware 100% Free")](https://youtu.be/oKuoWYz6NP8)
